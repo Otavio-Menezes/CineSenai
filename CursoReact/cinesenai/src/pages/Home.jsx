@@ -44,10 +44,9 @@ export const Home = () => {
   // Ao carregar a pagina carregue od filmes
   // Função (Diz o que fazer)
   // Array de Dependencias
-  useEffect(
-    () => {carregarFilmes()},
-    []
-  );
+  useEffect(() => {
+    carregarFilmes();
+  }, []);
 
   const [loading, setLoading] = useState(true);
   const [erro, setErro] = useState("");
@@ -178,7 +177,17 @@ export const Home = () => {
         {filmes.length} {filmes.length === 1 ? "Filme" : "Filmes"} Em cartaz
       </p>
 
-      {filteredFilmes.length > 0 ? (
+      {loading ? (
+        <div className="home-loading">Carregando filmes...</div>
+      ) : erro ? (
+        <div className="glass home-empty">
+          <h3 className="home-empty-title">Ops!</h3>
+          <p className="home-empty-text">{erro}</p>
+          <button className="btn btn-primary" onClick={carregarFilmes}>
+            Tentar de novo
+          </button>
+        </div>
+      ) : filteredFilmes.length > 0 ? (
         <div className="movie-grid">
           {filteredFilmes.map((filme) => (
             <FilmeCard
