@@ -1,11 +1,6 @@
 import "./Navbar.css";
-import { Link, useLocation } from "react-router-dom";
 
 export const Navbar = () => {
-  //useLocation mostra o link atual 
-  const location = useLocation();
-  const isActive = (path) => (location.pathname === path ? 'active' : '')
-
   return (
     <nav className="navbar glass">
       <div className="navbar-container">
@@ -22,12 +17,12 @@ export const Navbar = () => {
 
 
         <div className="navbar-links">
-          <Link to="/" className={`nav-link ${isActive("/")}`}>Catálogo</Link>
-          <Link to="/sessoes" className={`nav-link ${isActive("/sessoes")}`}>Sessões</Link>
+            <a href="/" className="nav-link active">Catálogo</a>
+            <a href="/sessoes" className="nav-link">Sessões</a>
         </div>
 
         <div className="navbar-auth">
-          <Link to="/login" className="navbar-login-btn">Entrar</Link>
+            <a href="/login" className="navbar-login-btn">Entrar</a>
         </div>
 
 
@@ -35,3 +30,5 @@ export const Navbar = () => {
     </nav>
   );
 };
+
+
