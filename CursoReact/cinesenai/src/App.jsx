@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
 import { Home } from "./pages/Home";
@@ -6,12 +5,14 @@ import { Rodape } from "./components/Rodape";
 import DetalheFilme from "./pages/DetalheFilme";
 import Login from "./pages/Login";
 import Sessoes from "./pages/Sessoes";
+import { AuthProvider } from "./context/AuthContext";
 
 //  O BrowserRouter sempre tem que esta no topo porque ele controla qual pagina entra e sai
 function App () {
 
   return (
   <BrowserRouter> 
+  <AuthProvider>
     <Navbar />
     
     <Routes>
@@ -23,28 +24,9 @@ function App () {
     </Routes>
 
     <Rodape />
+    </AuthProvider>
   </BrowserRouter>
   );
 }
 
 export default App;
-=======
-
-import { Navbar } from "./components/Navbar";
-import { Home } from "./pages/Home";
-
-
-function App() {
-
-  return (
-<>
-<Navbar />
-<Home />
-
-</>
-  )
-}
-
-export default App;
-
->>>>>>> e52cb30169a0c34fd5dd62e03cc1783acfe1d4e2

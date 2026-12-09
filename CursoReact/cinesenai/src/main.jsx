@@ -11,11 +11,7 @@ createRoot(document.getElementById('root')).render(
 
 
 
-<<<<<<< HEAD
 // const lista = document.querySelector("#Lista");
-=======
-// const lista = document.querySelector("#lista");
->>>>>>> e52cb30169a0c34fd5dd62e03cc1783acfe1d4e2
 
 // lista.innerHTML = "";
 
@@ -25,7 +21,6 @@ createRoot(document.getElementById('root')).render(
 //   li.textContent = filme.titulo;
 
 //   lista.appendChild(li);
-<<<<<<< HEAD
 // });
 
 // <ul>
@@ -33,17 +28,6 @@ createRoot(document.getElementById('root')).render(
 //     {filmes.map((filme) => (
 //       <li key={filme.id}>
 //         {filme.titulo}
-=======
-// })
-
-
-// //usando react já
-// <ul>
-  
-//     {filmes.map((filme) => (
-//       <li key={filme.id}> 
-//       {filme.titulo}
->>>>>>> e52cb30169a0c34fd5dd62e03cc1783acfe1d4e2
 //       </li>
 //     ))}
   
